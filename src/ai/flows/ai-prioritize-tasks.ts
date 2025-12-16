@@ -124,5 +124,3 @@ const prioritizeTasksFlow = ai.defineFlow(
 export async function prioritizeTasks(input: PrioritizeTasksInput): Promise<PrioritizeTasksOutput> {
   return prioritizeTasksFlow(input);
 }
-
-export type {PrioritizeTasksInputSchema, PrioritizeTasksOutputSchema};
